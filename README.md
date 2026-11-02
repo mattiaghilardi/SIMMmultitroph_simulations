@@ -10,7 +10,7 @@
 The goal of this project is to reproduce all results and figures of the
 simulations in the paper
 
-> Title: Best analytical practices for estimating consumer reliance on
+> Title: An analytical workflow for estimating consumer reliance on
 > basal food sources using bulk stable isotopes
 >
 > Authors: Ghilardi M, Morais RA, Brandl SJ, Casey JM, Mercière A, Morat
