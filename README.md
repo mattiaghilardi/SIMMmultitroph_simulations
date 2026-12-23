@@ -16,6 +16,9 @@ simulations in the paper
 > Authors: Ghilardi M, Morais RA, Brandl SJ, Casey JM, Mercière A, Morat
 > F, Schiettekatte NMD, Kayal M, Letourneur Y, Parravicini V
 
+accepted for publication in *Methods in Ecology and Evolution* (18 Dec
+2026).
+
 ## Instructions
 
 The project uses `targets` as pipeline tool to manage the entire project
